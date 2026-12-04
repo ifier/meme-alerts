@@ -1,0 +1,1199 @@
+{
+  "version": "af3712697c9d",
+  "currency": "UAH",
+  "defaultPrice": 50,
+  "memes": [
+    {
+      "id": "75-years-later",
+      "title": "75 Years Later",
+      "categories": [
+        "Час"
+      ],
+      "tags": [
+        {
+          "en": "time",
+          "uk": "час"
+        },
+        {
+          "en": "spongebob",
+          "uk": "губкабоб"
+        },
+        {
+          "en": "waiting",
+          "uk": "чекаємо"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/75-years-later/video.mp4",
+      "preview": "memes/75-years-later/preview.webp",
+      "durationMs": 1858,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": "best-cry",
+      "title": "Best cry ever",
+      "categories": [
+        "Реакції",
+        "Фейли"
+      ],
+      "tags": [
+        {
+          "en": "cry",
+          "uk": "плач"
+        },
+        {
+          "en": "sad",
+          "uk": "сум"
+        },
+        {
+          "en": "fail",
+          "uk": "фейл"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/best-cry/video.mp4",
+      "preview": "memes/best-cry/preview.webp",
+      "durationMs": 10010,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": "cat-fail",
+      "title": "Кіт-невдаха",
+      "categories": [
+        "Фейли",
+        "Тварини"
+      ],
+      "tags": [
+        {
+          "en": "fail",
+          "uk": "фейл"
+        },
+        {
+          "en": "cat",
+          "uk": "кіт"
+        },
+        {
+          "en": "animals",
+          "uk": "тварини"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/cat-fail/video.mp4",
+      "preview": "memes/cat-fail/preview.webp",
+      "durationMs": 10000,
+      "width": 852,
+      "height": 480
+    },
+    {
+      "id": "clapping",
+      "title": "Clapping",
+      "categories": [
+        "Реакції"
+      ],
+      "tags": [
+        {
+          "en": "applause",
+          "uk": "оплески"
+        },
+        {
+          "en": "sarcasm",
+          "uk": "сарказм"
+        },
+        {
+          "en": "respect",
+          "uk": "респект"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/clapping/video.mp4",
+      "preview": "memes/clapping/preview.webp",
+      "durationMs": 8008,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": "curb",
+      "title": "Curb Your Enthusiasm",
+      "categories": [
+        "Реакції",
+        "Фейли",
+        "Фейспалм"
+      ],
+      "tags": [
+        {
+          "en": "awkward",
+          "uk": "ніяково"
+        },
+        {
+          "en": "fail",
+          "uk": "фейл"
+        },
+        {
+          "en": "music",
+          "uk": "музика"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/curb/video.mp4",
+      "preview": "memes/curb/preview.webp",
+      "durationMs": 6800,
+      "width": 854,
+      "height": 480
+    },
+    {
+      "id": "daaamn",
+      "title": "Friday — daaamn",
+      "categories": [
+        "Реакції"
+      ],
+      "tags": [
+        {
+          "en": "damn",
+          "uk": "дамн"
+        },
+        {
+          "en": "wow",
+          "uk": "вау"
+        },
+        {
+          "en": "friday",
+          "uk": "пʼятниця"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/daaamn/video.mp4",
+      "preview": "memes/daaamn/preview.webp",
+      "durationMs": 3692,
+      "width": 854,
+      "height": 480
+    },
+    {
+      "id": "doge-dun",
+      "title": "Doge — dun dun duuun",
+      "categories": [
+        "Реакції",
+        "Тварини"
+      ],
+      "tags": [
+        {
+          "en": "drama",
+          "uk": "драма"
+        },
+        {
+          "en": "suspense",
+          "uk": "інтрига"
+        },
+        {
+          "en": "doge",
+          "uk": "доге"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/doge-dun/video.mp4",
+      "preview": "memes/doge-dun/preview.webp",
+      "durationMs": 4474,
+      "width": 960,
+      "height": 720
+    },
+    {
+      "id": "drake-dance",
+      "title": "Drake dancing (козачок)",
+      "categories": [
+        "Реакції"
+      ],
+      "tags": [
+        {
+          "en": "dance",
+          "uk": "танець"
+        },
+        {
+          "en": "drake",
+          "uk": "дрейк"
+        },
+        {
+          "en": "music",
+          "uk": "музика"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/drake-dance/video.mp4",
+      "preview": "memes/drake-dance/preview.webp",
+      "durationMs": 4017,
+      "width": 382,
+      "height": 402
+    },
+    {
+      "id": "dvd-corner",
+      "title": "DVD logo hits the corner",
+      "categories": [
+        "Реакції"
+      ],
+      "tags": [
+        {
+          "en": "dvd",
+          "uk": "двд"
+        },
+        {
+          "en": "corner",
+          "uk": "кут"
+        },
+        {
+          "en": "celebrate",
+          "uk": "святкуємо"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/dvd-corner/video.mp4",
+      "preview": "memes/dvd-corner/preview.webp",
+      "durationMs": 9009,
+      "width": 854,
+      "height": 480
+    },
+    {
+      "id": "emotional-damage",
+      "title": "Emotional Damage",
+      "categories": [
+        "Фейли"
+      ],
+      "tags": [
+        {
+          "en": "fail",
+          "uk": "фейл"
+        },
+        {
+          "en": "emotionaldamage",
+          "uk": "емоційнашкода"
+        },
+        {
+          "en": "stevenhe",
+          "uk": "стівенхе"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/emotional-damage/video.mp4",
+      "preview": "memes/emotional-damage/preview.webp",
+      "durationMs": 7549,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": "evil-baby",
+      "title": "Evil baby laugh",
+      "categories": [
+        "Реакції"
+      ],
+      "tags": [
+        {
+          "en": "laugh",
+          "uk": "сміх"
+        },
+        {
+          "en": "evil",
+          "uk": "злий"
+        },
+        {
+          "en": "baby",
+          "uk": "малюк"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/evil-baby/video.mp4",
+      "preview": "memes/evil-baby/preview.webp",
+      "durationMs": 6000,
+      "width": 426,
+      "height": 392
+    },
+    {
+      "id": "explosion",
+      "title": "Вибух",
+      "categories": [
+        "Реакції"
+      ],
+      "tags": [
+        {
+          "en": "explosion",
+          "uk": "вибух"
+        },
+        {
+          "en": "bang",
+          "uk": "бах"
+        },
+        {
+          "en": "epic",
+          "uk": "епік"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/explosion/video.mp4",
+      "preview": "memes/explosion/preview.webp",
+      "durationMs": 1648,
+      "width": 854,
+      "height": 480
+    },
+    {
+      "id": "facepalm",
+      "title": "Naked Gun — facepalm",
+      "categories": [
+        "Реакції",
+        "Фейли",
+        "Фейспалм"
+      ],
+      "tags": [
+        {
+          "en": "facepalm",
+          "uk": "фейспалм"
+        },
+        {
+          "en": "fail",
+          "uk": "фейл"
+        },
+        {
+          "en": "nakedgun",
+          "uk": "голийпістолет"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/facepalm/video.mp4",
+      "preview": "memes/facepalm/preview.webp",
+      "durationMs": 2002,
+      "width": 854,
+      "height": 480
+    },
+    {
+      "id": "hehe-boy",
+      "title": "HEHE BOY",
+      "categories": [
+        "Реакції"
+      ],
+      "tags": [
+        {
+          "en": "laugh",
+          "uk": "сміх"
+        },
+        {
+          "en": "hehe",
+          "uk": "хехе"
+        },
+        {
+          "en": "sly",
+          "uk": "хитро"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/hehe-boy/video.mp4",
+      "preview": "memes/hehe-boy/preview.webp",
+      "durationMs": 1997,
+      "width": 946,
+      "height": 624
+    },
+    {
+      "id": "here-we-go-again",
+      "title": "Ah shit, here we go again",
+      "categories": [
+        "Реакції",
+        "Фейспалм"
+      ],
+      "tags": [
+        {
+          "en": "again",
+          "uk": "знову"
+        },
+        {
+          "en": "gta",
+          "uk": "гта"
+        },
+        {
+          "en": "games",
+          "uk": "ігри"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/here-we-go-again/video.mp4",
+      "preview": "memes/here-we-go-again/preview.webp",
+      "durationMs": 2810,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": "homer-bushes",
+      "title": "Гомер у кущах",
+      "categories": [
+        "Реакції"
+      ],
+      "tags": [
+        {
+          "en": "leave",
+          "uk": "втеча"
+        },
+        {
+          "en": "awkward",
+          "uk": "ніяково"
+        },
+        {
+          "en": "simpsons",
+          "uk": "сімпсони"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/homer-bushes/video.mp4",
+      "preview": "memes/homer-bushes/preview.webp",
+      "durationMs": 6074,
+      "width": 624,
+      "height": 480
+    },
+    {
+      "id": "horses",
+      "title": "Don't push the horses",
+      "categories": [
+        "Україна",
+        "Реакції"
+      ],
+      "tags": [
+        {
+          "en": "ukraine",
+          "uk": "україна"
+        },
+        {
+          "en": "usyk",
+          "uk": "усик"
+        },
+        {
+          "en": "dontrush",
+          "uk": "неспіши"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/horses/video.mp4",
+      "preview": "memes/horses/preview.webp",
+      "durationMs": 10000,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": "huh-cat",
+      "title": "Huh cat",
+      "categories": [
+        "Реакції",
+        "Тварини"
+      ],
+      "tags": [
+        {
+          "en": "huh",
+          "uk": "га"
+        },
+        {
+          "en": "confused",
+          "uk": "шо"
+        },
+        {
+          "en": "cat",
+          "uk": "кіт"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/huh-cat/video.mp4",
+      "preview": "memes/huh-cat/preview.webp",
+      "durationMs": 4922,
+      "width": 854,
+      "height": 480
+    },
+    {
+      "id": "john-cena",
+      "title": "And his name is John Cena",
+      "categories": [
+        "Реакції"
+      ],
+      "tags": [
+        {
+          "en": "johncena",
+          "uk": "джонсіна"
+        },
+        {
+          "en": "invisible",
+          "uk": "невидимка"
+        },
+        {
+          "en": "wrestling",
+          "uk": "реслінг"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/john-cena/video.mp4",
+      "preview": "memes/john-cena/preview.webp",
+      "durationMs": 10000,
+      "width": 854,
+      "height": 480
+    },
+    {
+      "id": "kermit-tea",
+      "title": "Kermit sipping tea",
+      "categories": [
+        "Реакції"
+      ],
+      "tags": [
+        {
+          "en": "tea",
+          "uk": "чай"
+        },
+        {
+          "en": "sarcasm",
+          "uk": "сарказм"
+        },
+        {
+          "en": "kermit",
+          "uk": "кермит"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/kermit-tea/video.mp4",
+      "preview": "memes/kermit-tea/preview.webp",
+      "durationMs": 1835,
+      "width": 854,
+      "height": 480
+    },
+    {
+      "id": "ladidadida",
+      "title": "Peter — la-di-da-di-da",
+      "categories": [
+        "Реакції"
+      ],
+      "tags": [
+        {
+          "en": "ignore",
+          "uk": "ігнор"
+        },
+        {
+          "en": "lalala",
+          "uk": "лалала"
+        },
+        {
+          "en": "familyguy",
+          "uk": "гріфіни"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/ladidadida/video.mp4",
+      "preview": "memes/ladidadida/preview.webp",
+      "durationMs": 10010,
+      "width": 640,
+      "height": 480
+    },
+    {
+      "id": "metal-pipe",
+      "title": "Metal pipe",
+      "categories": [
+        "Фейли"
+      ],
+      "tags": [
+        {
+          "en": "fail",
+          "uk": "фейл"
+        },
+        {
+          "en": "bang",
+          "uk": "бах"
+        },
+        {
+          "en": "sound",
+          "uk": "звук"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/metal-pipe/video.mp4",
+      "preview": "memes/metal-pipe/preview.webp",
+      "durationMs": 4400,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": "mr-bean-magic",
+      "title": "Mr. Bean — Magic",
+      "categories": [
+        "Реакції"
+      ],
+      "tags": [
+        {
+          "en": "sly",
+          "uk": "хитро"
+        },
+        {
+          "en": "mrbean",
+          "uk": "містербін"
+        },
+        {
+          "en": "magic",
+          "uk": "магія"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/mr-bean-magic/video.mp4",
+      "preview": "memes/mr-bean-magic/preview.webp",
+      "durationMs": 2920,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": "mutahar-laugh",
+      "title": "Mutahar laugh",
+      "categories": [
+        "Реакції"
+      ],
+      "tags": [
+        {
+          "en": "laugh",
+          "uk": "сміх"
+        },
+        {
+          "en": "lol",
+          "uk": "лол"
+        },
+        {
+          "en": "mutahar",
+          "uk": "мутахар"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/mutahar-laugh/video.mp4",
+      "preview": "memes/mutahar-laugh/preview.webp",
+      "durationMs": 8000,
+      "width": 492,
+      "height": 480
+    },
+    {
+      "id": "no-god-please",
+      "title": "No God! Please no!",
+      "categories": [
+        "Реакції",
+        "Фейли"
+      ],
+      "tags": [
+        {
+          "en": "no",
+          "uk": "ні"
+        },
+        {
+          "en": "despair",
+          "uk": "відчай"
+        },
+        {
+          "en": "theoffice",
+          "uk": "офіс"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/no-god-please/video.mp4",
+      "preview": "memes/no-god-please/preview.webp",
+      "durationMs": 10010,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": "no-no-no",
+      "title": "No, no, no, no!",
+      "categories": [
+        "Реакції"
+      ],
+      "tags": [
+        {
+          "en": "no",
+          "uk": "ні"
+        },
+        {
+          "en": "panic",
+          "uk": "паніка"
+        },
+        {
+          "en": "punisher",
+          "uk": "каратель"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/no-no-no/video.mp4",
+      "preview": "memes/no-no-no/preview.webp",
+      "durationMs": 3360,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": "noice",
+      "title": "Noice",
+      "categories": [
+        "Реакції"
+      ],
+      "tags": [
+        {
+          "en": "nice",
+          "uk": "найс"
+        },
+        {
+          "en": "approve",
+          "uk": "схвалюю"
+        },
+        {
+          "en": "sarcasm",
+          "uk": "сарказм"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/noice/video.mp4",
+      "preview": "memes/noice/preview.webp",
+      "durationMs": 1760,
+      "width": 480,
+      "height": 270
+    },
+    {
+      "id": "ouch-1",
+      "title": "ouch #1",
+      "categories": [
+        "Реакції"
+      ],
+      "tags": [
+        {
+          "en": "ouch",
+          "uk": "ой"
+        },
+        {
+          "en": "pain",
+          "uk": "боляче"
+        },
+        {
+          "en": "monstersinc",
+          "uk": "корпораціямонстрів"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/ouch-1/video.mp4",
+      "preview": "memes/ouch-1/preview.webp",
+      "durationMs": 1091,
+      "width": 480,
+      "height": 480
+    },
+    {
+      "id": "parrot-laugh",
+      "title": "Папуга регоче",
+      "categories": [
+        "Тварини",
+        "Реакції"
+      ],
+      "tags": [
+        {
+          "en": "laugh",
+          "uk": "сміх"
+        },
+        {
+          "en": "parrot",
+          "uk": "папуга"
+        },
+        {
+          "en": "animals",
+          "uk": "тварини"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/parrot-laugh/video.mp4",
+      "preview": "memes/parrot-laugh/preview.webp",
+      "durationMs": 6006,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": "rickroll",
+      "title": "Never Gonna Give You Up",
+      "categories": [
+        "Реакції"
+      ],
+      "tags": [
+        {
+          "en": "rickroll",
+          "uk": "рікрол"
+        },
+        {
+          "en": "troll",
+          "uk": "тролінг"
+        },
+        {
+          "en": "music",
+          "uk": "музика"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/rickroll/video.mp4",
+      "preview": "memes/rickroll/preview.webp",
+      "durationMs": 10000,
+      "width": 854,
+      "height": 480
+    },
+    {
+      "id": "risitas",
+      "title": "Risitas",
+      "categories": [
+        "Реакції"
+      ],
+      "tags": [
+        {
+          "en": "laugh",
+          "uk": "сміх"
+        },
+        {
+          "en": "lol",
+          "uk": "лол"
+        },
+        {
+          "en": "risitas",
+          "uk": "рісітас"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/risitas/video.mp4",
+      "preview": "memes/risitas/preview.webp",
+      "durationMs": 7000,
+      "width": 950,
+      "height": 720
+    },
+    {
+      "id": "ron-trash",
+      "title": "Ron throws the computer away",
+      "categories": [
+        "Реакції",
+        "Фейли"
+      ],
+      "tags": [
+        {
+          "en": "trash",
+          "uk": "смітник"
+        },
+        {
+          "en": "rage",
+          "uk": "злість"
+        },
+        {
+          "en": "parksandrec",
+          "uk": "паркиівідпочинок"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/ron-trash/video.mp4",
+      "preview": "memes/ron-trash/preview.webp",
+      "durationMs": 5200,
+      "width": 854,
+      "height": 480
+    },
+    {
+      "id": "screaming-sheep",
+      "title": "Screaming Sheep",
+      "categories": [
+        "Тварини"
+      ],
+      "tags": [
+        {
+          "en": "scream",
+          "uk": "крик"
+        },
+        {
+          "en": "sheep",
+          "uk": "вівця"
+        },
+        {
+          "en": "animals",
+          "uk": "тварини"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/screaming-sheep/video.mp4",
+      "preview": "memes/screaming-sheep/preview.webp",
+      "durationMs": 6153,
+      "width": 852,
+      "height": 480
+    },
+    {
+      "id": "shrek-grin",
+      "title": "Shrek — devilish grin",
+      "categories": [
+        "Реакції"
+      ],
+      "tags": [
+        {
+          "en": "sly",
+          "uk": "хитро"
+        },
+        {
+          "en": "grin",
+          "uk": "посмішка"
+        },
+        {
+          "en": "shrek",
+          "uk": "шрек"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/shrek-grin/video.mp4",
+      "preview": "memes/shrek-grin/preview.webp",
+      "durationMs": 7167,
+      "width": 854,
+      "height": 480
+    },
+    {
+      "id": "sloth-lol",
+      "title": "Лінивець сміється",
+      "categories": [
+        "Реакції",
+        "Тварини"
+      ],
+      "tags": [
+        {
+          "en": "slow",
+          "uk": "повільно"
+        },
+        {
+          "en": "laugh",
+          "uk": "сміх"
+        },
+        {
+          "en": "zootopia",
+          "uk": "зоотрополіс"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/sloth-lol/video.mp4",
+      "preview": "memes/sloth-lol/preview.webp",
+      "durationMs": 10010,
+      "width": 1280,
+      "height": 536
+    },
+    {
+      "id": "snoring-cat",
+      "title": "Кіт хропе",
+      "categories": [
+        "Тварини",
+        "Час"
+      ],
+      "tags": [
+        {
+          "en": "sleep",
+          "uk": "сон"
+        },
+        {
+          "en": "cat",
+          "uk": "кіт"
+        },
+        {
+          "en": "boring",
+          "uk": "нудно"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/snoring-cat/video.mp4",
+      "preview": "memes/snoring-cat/preview.webp",
+      "durationMs": 10000,
+      "width": 608,
+      "height": 610
+    },
+    {
+      "id": "supa-hot-fire",
+      "title": "Supa Hot Fire — OHHHH",
+      "categories": [
+        "Реакції"
+      ],
+      "tags": [
+        {
+          "en": "roast",
+          "uk": "прожарка"
+        },
+        {
+          "en": "rap",
+          "uk": "реп"
+        },
+        {
+          "en": "ohhh",
+          "uk": "ооо"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/supa-hot-fire/video.mp4",
+      "preview": "memes/supa-hot-fire/preview.webp",
+      "durationMs": 7000,
+      "width": 852,
+      "height": 480
+    },
+    {
+      "id": "sweaty-gamer",
+      "title": "Sweaty gamer",
+      "categories": [
+        "Ігри"
+      ],
+      "tags": [
+        {
+          "en": "tryhard",
+          "uk": "потний"
+        },
+        {
+          "en": "focus",
+          "uk": "фокус"
+        },
+        {
+          "en": "games",
+          "uk": "ігри"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/sweaty-gamer/video.mp4",
+      "preview": "memes/sweaty-gamer/preview.webp",
+      "durationMs": 9613,
+      "width": 1160,
+      "height": 720
+    },
+    {
+      "id": "wait-a-minute",
+      "title": "Wait a minute",
+      "categories": [
+        "Реакції"
+      ],
+      "tags": [
+        {
+          "en": "wait",
+          "uk": "стоп"
+        },
+        {
+          "en": "whoareyou",
+          "uk": "хтоти"
+        },
+        {
+          "en": "sus",
+          "uk": "підозріло"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/wait-a-minute/video.mp4",
+      "preview": "memes/wait-a-minute/preview.webp",
+      "durationMs": 5828,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": "wow-eddy",
+      "title": "Wow",
+      "categories": [
+        "Реакції"
+      ],
+      "tags": [
+        {
+          "en": "wow",
+          "uk": "вау"
+        },
+        {
+          "en": "sarcasm",
+          "uk": "сарказм"
+        },
+        {
+          "en": "amazed",
+          "uk": "вражає"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/wow-eddy/video.mp4",
+      "preview": "memes/wow-eddy/preview.webp",
+      "durationMs": 5400,
+      "width": 640,
+      "height": 480
+    },
+    {
+      "id": "yes-yes",
+      "title": "Yes! Yes!",
+      "categories": [
+        "Реакції",
+        "Ігри"
+      ],
+      "tags": [
+        {
+          "en": "yes",
+          "uk": "так"
+        },
+        {
+          "en": "win",
+          "uk": "перемога"
+        },
+        {
+          "en": "streetfighter",
+          "uk": "стрітфайтер"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/yes-yes/video.mp4",
+      "preview": "memes/yes-yes/preview.webp",
+      "durationMs": 5640,
+      "width": 854,
+      "height": 480
+    },
+    {
+      "id": "you-serious",
+      "title": "You serious?",
+      "categories": [
+        "Реакції"
+      ],
+      "tags": [
+        {
+          "en": "seriously",
+          "uk": "серйозно"
+        },
+        {
+          "en": "laugh",
+          "uk": "сміх"
+        },
+        {
+          "en": "spiderman",
+          "uk": "людинапавук"
+        }
+      ],
+      "type": "free",
+      "price": null,
+      "video": "memes/you-serious/video.mp4",
+      "preview": "memes/you-serious/preview.webp",
+      "durationMs": 9000,
+      "width": 1280,
+      "height": 720
+    }
+  ]
+}
