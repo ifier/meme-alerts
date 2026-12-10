@@ -1,0 +1,1 @@
+var e=`/meme-alerts/assets/ffmpeg-core-CgUfceKH.wasm`;export{e as default};
